@@ -1,17 +1,17 @@
 class PantherCloudConnectedSetup < Formula
   # Used for programmatic updates (see update-formula.sh)
   CHECKSUMS = {
-    darwin_x86_64: "b0895dbc6882058462ac220c9a4af56e16572dfe66bbc4944023ef71621db85d",
-    darwin_arm64: "5608ca1cbb5b565b77bcbe6317048234c2766d34982934e8bf162980c2992156",
-    linux_x86_64: "ec2dee2f5a8e39c6afae48b8361db2b7272883b30ce1f471d63ab01ae613cb9c",
-    linux_arm64: "5c84adbe3c8338038154b4bd0d1fe90413f43d4bf9cc030cd7f7bb4b56a88e75"
+    darwin_x86_64: "6c8d01b97c04823943aa0aa1a437c982f741aff2fd9533eb7cc97a0ae4214bb8",
+    darwin_arm64: "4bbe2176f88ab2c4a061877f7d6d160b1e41c5df32923794e4f300f337398b35",
+    linux_x86_64: "02a53eaa25217b375112b5937dc02777ef5a7dc46d09f1e9534ce5144d0ceb7b",
+    linux_arm64: "c059b9a575a9af6a076949b46c2efe862d4f5619664d353d0101b41b1e1849c1"
   }.freeze
 
   desc "Tools for Panther deployments"
   homepage "https://github.com/panther-labs/panther-cli"
   # Specify the version of the release. This will be used in the binary URLs.
   # You will update this and the sha256 checksums for each new release.
-  version "0.0.48"
+  version "0.0.52"
   license "Apache-2.0"
 
   # For HEAD installs, we build from source.
